@@ -1,14 +1,3 @@
-/*
-m, n
-m + n = 3k
-m - 2x1 - x2 = 0
-n - x1 - 2x2 = 0
-
-
-*/
-
-
-
 #include <bits/stdc++.h>
 using namespace std;
 
